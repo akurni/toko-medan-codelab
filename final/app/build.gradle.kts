@@ -41,4 +41,9 @@ dependencies {
     // On-device function calling: ML Kit GenAI
     implementation(libs.mlkit.genai.prompt)
     implementation(libs.mlkit.genai.schema)
+
+    implementation(libs.kotlinx.serialization.json)
+
+    implementation(platform("com.google.firebase:firebase-bom:35.2.0"))
+    implementation("com.google.firebase:firebase-analytics")
 }

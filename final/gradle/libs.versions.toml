@@ -13,6 +13,7 @@ firebaseAiOnDevice = "16.0.0-beta08"
 firebaseAppCheckDebug = "20.1.0"
 mlkitGenaiPrompt = "1.0.0-beta5"
 mlkitGenaiSchema = "1.0.0-alpha2"
+kotlinxSerializationJson = "1.8.0"
 
 [libraries]
 androidx-core-ktx = { module = "androidx.core:core-ktx", version.ref = "coreKtx" }
@@ -26,6 +27,7 @@ firebase-ai-ondevice = { module = "com.google.firebase:firebase-ai-ondevice", ve
 firebase-appcheck-debug = { module = "com.google.firebase:firebase-appcheck-debug", version.ref = "firebaseAppCheckDebug" }
 mlkit-genai-prompt = { module = "com.google.mlkit:genai-prompt", version.ref = "mlkitGenaiPrompt" }
 mlkit-genai-schema = { module = "com.google.mlkit:genai-schema", version.ref = "mlkitGenaiSchema" }
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinxSerializationJson" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }

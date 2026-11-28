@@ -7,8 +7,8 @@ import com.google.firebase.ai.type.GenerativeBackend
 import com.google.firebase.ai.type.PublicPreviewAPI
 // Hybrid types ship in firebase-ai-ondevice. If these two imports don't resolve,
 // delete them and let Android Studio auto-import OnDeviceConfig / InferenceMode.
-import com.google.firebase.ai.type.InferenceMode
-import com.google.firebase.ai.type.OnDeviceConfig
+import com.google.firebase.ai.InferenceMode
+import com.google.firebase.ai.OnDeviceConfig
 import id.lumio.tokomedan.data.Order
 
 /**
