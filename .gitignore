@@ -1,0 +1,12 @@
+# macOS / editors
+.DS_Store
+.idea/
+*.iml
+
+# Android / Gradle (also covered inside starter/ and final/)
+**/.gradle/
+**/build/
+**/local.properties
+
+# Never commit Firebase config: each attendee uses their own project
+**/google-services.json
